@@ -2,6 +2,24 @@
 
 Este archivo lo lee `/retomar` al abrir sesion en este proyecto. Un traspaso nuevo se agrega arriba de este; el anterior baja a "Historico" al final, nunca se borra.
 
+## Traspaso 28-nov-2026: Magallanes (viaje de los padres, 12 al 18 de diciembre)
+
+Sesion de chat movida a Claude Code. Lo de abajo (Jujuy) queda como historico.
+
+**Hecho en `magallanes-2026.html`** (editado a mano, sin commit ni push):
+- Isla Magdalena fuera del plan, por decision de Claudia. Domingo 13: Reserva Nacional Magallanes 09:45, Fuerte Bulnes 12:10, cementerio 16:30.
+- Martes 15: Cueva del Milodon 10:30, o dia del parque si el pronostico lo pide (entonces el Milodon pasa al miercoles).
+- Jueves 17: navegacion al glaciar Grey 12:00 a 15:45 ($120.000 por adulto, 2026-27; la de 9:00 no llega al glaciar). Plan B: Balmaceda y Serrano de medio dia el martes.
+- Seccion "Como ver los glaciares" arriba del mapa; tarifas oficiales del parque ($9.400 un dia, $14.200 dos, mayores de 60 liberados); noches: Punta Arenas sab 12 y dom 13, Natales lun 14, mar 15 y jue 17, Rio Serrano mie 16.
+- Rutas del domingo y martes en el mapa dibujadas a mano (sin OSRM): aproximadas.
+
+**Pendiente:**
+1. Revisar la pagina en el navegador y hacer commit y push (Claudia quiere la pagina online en el repo; solo `magallanes-2026.html`, los cambios de `desierto-florido-*` y `gen2.py` no son de esta sesion).
+2. `tools/magallanes/gen_pa.py` quedo desfasado (su cambio sin commit todavia trae Isla Magdalena): NO volver a correrlo, la fuente es el HTML editado a mano. Su cambio local queda sin commit hasta que Nicolas decida descartarlo.
+5. Glaciares: dos opciones al mismo nivel, Grey (jue 17) o Balmaceda y Serrano (mar 15). Con Serrano, el parque cabe en el miercoles y el jueves queda libre.
+3. Pronostico: el 28-nov AccuWeather y yr.no no cubrian del 13 al 18. Revisar el 5 o 6 de diciembre.
+4. Confirmar con los operadores tarifa para mayores de 60 (Grey, Parque del Estrecho).
+
 ## 0. Traspaso vigente (25-sep-2026)
 
 Estado fijado **sin trabajo en curso**: los siete subagentes de la sesion terminaron y reportaron, no hay servidor local ni procesos corriendo (`netstat` sin nada en el puerto 8899) y no hay ramas sin integrar. Sesion "plan viajes v2", abierta el 10-sep. El viaje parte el viernes 25-sep.
