@@ -16,6 +16,7 @@ Sesion de chat movida a Claude Code. Lo de abajo (Jujuy) queda como historico.
 **Pendiente:**
 1. Revisar la pagina en el navegador y hacer commit y push (Claudia quiere la pagina online en el repo; solo `magallanes-2026.html`, los cambios de `desierto-florido-*` y `gen2.py` no son de esta sesion).
 2. `tools/magallanes/gen_pa.py` quedo desfasado (su cambio sin commit todavia trae Isla Magdalena): NO volver a correrlo, la fuente es el HTML editado a mano. Su cambio local queda sin commit hasta que Nicolas decida descartarlo.
+6. Miercoles 16 ahora pasa por Pudeto, Administracion (CONAF, OSM -51.1789,-72.9569) y Guarderia Lago Grey, y duerme en Rio Serrano: 196 km y 5,1 h de manejo (OSRM), por encima del tope de unas 4 h que dice la portada.
 5. Glaciares: dos opciones al mismo nivel, Grey (jue 17) o Balmaceda y Serrano (mar 15). Con Serrano, el parque cabe en el miercoles y el jueves queda libre.
 3. Pronostico: el 28-nov AccuWeather y yr.no no cubrian del 13 al 18. Revisar el 5 o 6 de diciembre.
 4. Confirmar con los operadores tarifa para mayores de 60 (Grey, Parque del Estrecho).
