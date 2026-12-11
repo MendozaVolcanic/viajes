@@ -11,3 +11,6 @@ tools/desierto_florido/*.npy
 tools/desierto_florido/*.png
 tools/magallanes/*.json
 tools/magallanes/*.png
+
+# traspaso entre sesiones: trae viajes, familia y finanzas; el repo es publico, se respalda por OneDrive
+docs/PROXIMA-SESION.md
